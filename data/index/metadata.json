@@ -1,0 +1,104 @@
+{
+  "chunks": [
+    {
+      "doc_id": "test_rag_a936131f",
+      "chunk_id": 0,
+      "text": "Le Retrieval-Augmented Generation (RAG) est une technique utilisée en intelligence artificielle.\n\nLe principe du RAG est de combiner deux étapes principales :\n1. Une étape de recherche d'information (retrieval) dans une base de documents.\n2. Une étape de génération de texte à l'aide d'un modèle de langage.\n\nDans un système RAG, les documents sont d'abord découpés en petits morceaux appelés chunks.\nChaque chunk est transformé en un vecteur numérique appelé embedding.\n\nLes embeddings sont stockés dans une base vectorielle comme FAISS.\nLorsqu'un utilisateur pose une question, le système recherche les chunks les plus similaires à la question.\n\nEnsuite, un modèle de langage (LLM) génère une réponse en utilisant uniquement les chunks retrouvés.\nCela permet de produire des réponses plus précises"
+    },
+    {
+      "doc_id": "test_rag_a936131f",
+      "chunk_id": 1,
+      "text": "suite, un modèle de langage (LLM) génère une réponse en utilisant uniquement les chunks retrouvés.\nCela permet de produire des réponses plus précises et basées sur les documents fournis.\n\nRAG est souvent utilisé pour les chatbots, l'analyse de documents et les systèmes de question-réponse."
+    },
+    {
+      "doc_id": "test_rag_9f8fc873",
+      "chunk_id": 0,
+      "text": "Le Retrieval-Augmented Generation (RAG) est une technique utilisée en intelligence artificielle.\n\nLe principe du RAG est de combiner deux étapes principales :\n1. Une étape de recherche d'information (retrieval) dans une base de documents.\n2. Une étape de génération de texte à l'aide d'un modèle de langage.\n\nDans un système RAG, les documents sont d'abord découpés en petits morceaux appelés chunks.\nChaque chunk est transformé en un vecteur numérique appelé embedding.\n\nLes embeddings sont stockés dans une base vectorielle comme FAISS.\nLorsqu'un utilisateur pose une question, le système recherche les chunks les plus similaires à la question.\n\nEnsuite, un modèle de langage (LLM) génère une réponse en utilisant uniquement les chunks retrouvés.\nCela permet de produire des réponses plus précises"
+    },
+    {
+      "doc_id": "test_rag_9f8fc873",
+      "chunk_id": 1,
+      "text": "suite, un modèle de langage (LLM) génère une réponse en utilisant uniquement les chunks retrouvés.\nCela permet de produire des réponses plus précises et basées sur les documents fournis.\n\nRAG est souvent utilisé pour les chatbots, l'analyse de documents et les systèmes de question-réponse."
+    },
+    {
+      "doc_id": "test_rag_c684d908",
+      "chunk_id": 0,
+      "text": "Le Retrieval-Augmented Generation (RAG) est une technique utilisée en intelligence artificielle.\n\nLe principe du RAG est de combiner deux étapes principales :\n1. Une étape de recherche d'information (retrieval) dans une base de documents.\n2. Une étape de génération de texte à l'aide d'un modèle de langage.\n\nDans un système RAG, les documents sont d'abord découpés en petits morceaux appelés chunks.\nChaque chunk est transformé en un vecteur numérique appelé embedding.\n\nLes embeddings sont stockés dans une base vectorielle comme FAISS.\nLorsqu'un utilisateur pose une question, le système recherche les chunks les plus similaires à la question.\n\nEnsuite, un modèle de langage (LLM) génère une réponse en utilisant uniquement les chunks retrouvés.\nCela permet de produire des réponses plus précises"
+    },
+    {
+      "doc_id": "test_rag_c684d908",
+      "chunk_id": 1,
+      "text": "suite, un modèle de langage (LLM) génère une réponse en utilisant uniquement les chunks retrouvés.\nCela permet de produire des réponses plus précises et basées sur les documents fournis.\n\nRAG est souvent utilisé pour les chatbots, l'analyse de documents et les systèmes de question-réponse."
+    },
+    {
+      "doc_id": "test_rag_71fcee8d",
+      "chunk_id": 0,
+      "text": "Le Retrieval-Augmented Generation (RAG) est une technique utilisée en intelligence artificielle.\n\nLe principe du RAG est de combiner deux étapes principales :\n1. Une étape de recherche d'information (retrieval) dans une base de documents.\n2. Une étape de génération de texte à l'aide d'un modèle de langage.\n\nDans un système RAG, les documents sont d'abord découpés en petits morceaux appelés chunks.\nChaque chunk est transformé en un vecteur numérique appelé embedding.\n\nLes embeddings sont stockés dans une base vectorielle comme FAISS.\nLorsqu'un utilisateur pose une question, le système recherche les chunks les plus similaires à la question.\n\nEnsuite, un modèle de langage (LLM) génère une réponse en utilisant uniquement les chunks retrouvés.\nCela permet de produire des réponses plus précises"
+    },
+    {
+      "doc_id": "test_rag_71fcee8d",
+      "chunk_id": 1,
+      "text": "suite, un modèle de langage (LLM) génère une réponse en utilisant uniquement les chunks retrouvés.\nCela permet de produire des réponses plus précises et basées sur les documents fournis.\n\nRAG est souvent utilisé pour les chatbots, l'analyse de documents et les systèmes de question-réponse."
+    },
+    {
+      "doc_id": "test_rag_1d05a963",
+      "chunk_id": 0,
+      "text": "Retrieval-Augmented Generation (RAG) is a technique used in artificial intelligence to improve the quality of generated answers.\n\nThe main idea of RAG is to combine two key steps:\n1. An information retrieval step that searches for relevant documents or passages.\n2. A text generation step powered by a language model.\n\nIn a RAG system, documents are first split into smaller pieces called chunks.\nEach chunk is converted into a numerical vector representation known as an embedding.\n\nThese embeddings are stored in a vector database such as FAISS.\nWhen a user asks a question, the system retrieves the most relevant chunks based on vector similarity.\n\nThe language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nR"
+    },
+    {
+      "doc_id": "test_rag_1d05a963",
+      "chunk_id": 1,
+      "text": "The language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nRAG systems are commonly used in chatbots, document analysis, and question-answering applications."
+    },
+    {
+      "doc_id": "test_rag_038f4fb2",
+      "chunk_id": 0,
+      "text": "Retrieval-Augmented Generation (RAG) is a technique used in artificial intelligence to improve the quality of generated answers.\n\nThe main idea of RAG is to combine two key steps:\n1. An information retrieval step that searches for relevant documents or passages.\n2. A text generation step powered by a language model.\n\nIn a RAG system, documents are first split into smaller pieces called chunks.\nEach chunk is converted into a numerical vector representation known as an embedding.\n\nThese embeddings are stored in a vector database such as FAISS.\nWhen a user asks a question, the system retrieves the most relevant chunks based on vector similarity.\n\nThe language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nR"
+    },
+    {
+      "doc_id": "test_rag_038f4fb2",
+      "chunk_id": 1,
+      "text": "The language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nRAG systems are commonly used in chatbots, document analysis, and question-answering applications."
+    },
+    {
+      "doc_id": "test_rag_48c0cb47",
+      "chunk_id": 0,
+      "text": "Retrieval-Augmented Generation (RAG) is a technique used in artificial intelligence to improve the quality of generated answers.\n\nThe main idea of RAG is to combine two key steps:\n1. An information retrieval step that searches for relevant documents or passages.\n2. A text generation step powered by a language model.\n\nIn a RAG system, documents are first split into smaller pieces called chunks.\nEach chunk is converted into a numerical vector representation known as an embedding.\n\nThese embeddings are stored in a vector database such as FAISS.\nWhen a user asks a question, the system retrieves the most relevant chunks based on vector similarity.\n\nThe language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nR"
+    },
+    {
+      "doc_id": "test_rag_48c0cb47",
+      "chunk_id": 1,
+      "text": "The language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nRAG systems are commonly used in chatbots, document analysis, and question-answering applications."
+    },
+    {
+      "doc_id": "test_rag_8df94bac",
+      "chunk_id": 0,
+      "text": "Retrieval-Augmented Generation (RAG) is a technique used in artificial intelligence to improve the quality of generated answers.\n\nThe main idea of RAG is to combine two key steps:\n1. An information retrieval step that searches for relevant documents or passages.\n2. A text generation step powered by a language model.\n\nIn a RAG system, documents are first split into smaller pieces called chunks.\nEach chunk is converted into a numerical vector representation known as an embedding.\n\nThese embeddings are stored in a vector database such as FAISS.\nWhen a user asks a question, the system retrieves the most relevant chunks based on vector similarity.\n\nThe language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nR"
+    },
+    {
+      "doc_id": "test_rag_8df94bac",
+      "chunk_id": 1,
+      "text": "The language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nRAG systems are commonly used in chatbots, document analysis, and question-answering applications."
+    },
+    {
+      "doc_id": "test_rag_8d7d0e61",
+      "chunk_id": 0,
+      "text": "Retrieval-Augmented Generation (RAG) is a technique used in artificial intelligence to improve the quality of generated answers.\n\nThe main idea of RAG is to combine two key steps:\n1. An information retrieval step that searches for relevant documents or passages.\n2. A text generation step powered by a language model.\n\nIn a RAG system, documents are first split into smaller pieces called chunks.\nEach chunk is converted into a numerical vector representation known as an embedding.\n\nThese embeddings are stored in a vector database such as FAISS.\nWhen a user asks a question, the system retrieves the most relevant chunks based on vector similarity.\n\nThe language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nR"
+    },
+    {
+      "doc_id": "test_rag_8d7d0e61",
+      "chunk_id": 1,
+      "text": "The language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nRAG systems are commonly used in chatbots, document analysis, and question-answering applications."
+    },
+    {
+      "doc_id": "test_rag_1b76eaa1",
+      "chunk_id": 0,
+      "text": "Retrieval-Augmented Generation (RAG) is a technique used in artificial intelligence to improve the quality of generated answers.\n\nThe main idea of RAG is to combine two key steps:\n1. An information retrieval step that searches for relevant documents or passages.\n2. A text generation step powered by a language model.\n\nIn a RAG system, documents are first split into smaller pieces called chunks.\nEach chunk is converted into a numerical vector representation known as an embedding.\n\nThese embeddings are stored in a vector database such as FAISS.\nWhen a user asks a question, the system retrieves the most relevant chunks based on vector similarity.\n\nThe language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nR"
+    },
+    {
+      "doc_id": "test_rag_1b76eaa1",
+      "chunk_id": 1,
+      "text": "The language model then generates an answer using only the retrieved context.\nThis approach reduces hallucinations and improves factual accuracy.\n\nRAG systems are commonly used in chatbots, document analysis, and question-answering applications."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+Le Retrieval-Augmented Generation (RAG) est une technique utilisée en intelligence artificielle.
+
+Le principe du RAG est de combiner deux étapes principales :
+1. Une étape de recherche d'information (retrieval) dans une base de documents.
+2. Une étape de génération de texte à l'aide d'un modèle de langage.
+
+Dans un système RAG, les documents sont d'abord découpés en petits morceaux appelés chunks.
+Chaque chunk est transformé en un vecteur numérique appelé embedding.
+
+Les embeddings sont stockés dans une base vectorielle comme FAISS.
+Lorsqu'un utilisateur pose une question, le système recherche les chunks les plus similaires à la question.
+
+Ensuite, un modèle de langage (LLM) génère une réponse en utilisant uniquement les chunks retrouvés.
+Cela permet de produire des réponses plus précises et basées sur les documents fournis.
+
+RAG est souvent utilisé pour les chatbots, l'analyse de documents et les systèmes de question-réponse.
